@@ -2,7 +2,7 @@ import { useState } from 'react';
 import './App.css';
 
 // Replace with your deployed Google Apps Script Web App URL
-const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbx712Bo5IDvNVA1CNpAjxvTIBLV_JX4ckKnJQQjfeT3R-0fM4kewKxZwk_4OVm-KOOu/exec';
+const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxhUoAmDSeozihKoUWJYpzUWqDtkBAEQMd37VewZhUZfrlqGbaZfi4uliYKzS8dwpBssA/exec';
 
 export default function App() {
   const [nameInput, setNameInput] = useState('');
