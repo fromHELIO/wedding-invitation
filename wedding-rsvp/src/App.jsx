@@ -89,7 +89,7 @@ export default function App() {
       <div className="invitation-card">
         <p className="subtitle">TOGETHER WITH THEIR FAMILIES</p>
         <h1 className="couple-names">Eann & Alexandra</h1>
-        <p className="event-details">Saturday, March 18th 2027 • Belleza Farm</p>
+        <p className="event-details">Thursday, March 18th 2027 • Belleza Farm</p>
 
         <div className="divider"></div>
 
